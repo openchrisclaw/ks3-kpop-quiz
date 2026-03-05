@@ -1,0 +1,10 @@
+{
+  "name": "ks3-kpop-quiz",
+  "version": "1.0.0",
+  "description": "K-pop styled KS3 revision quiz with 500-question bank",
+  "scripts": {
+    "generate:questions": "python3 scripts/generate_question_bank.py",
+    "serve": "npx serve ."
+  },
+  "license": "MIT"
+}

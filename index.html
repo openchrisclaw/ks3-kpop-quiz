@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KS3 K•Pop Quiz Stage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+  <div class="background-stars" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">KS3 comeback tour</p>
+        <h1>Galaxy Brain Soundcheck</h1>
+        <p class="lede">Drop your name, smash ten mixed-subject questions, and earn your trainee stripes with our 100-question-per-subject vault. Powered by neon energy, UK curriculum vibes, and a hint of Seoul.</p>
+      </div>
+      <div class="hero-pill">K•POP STUDY MODE</div>
+    </header>
+
+    <section id="intro-screen" class="panel active">
+      <form id="intro-form" class="card">
+        <h2>Step on stage</h2>
+        <label for="learner-name">Your name</label>
+        <input id="learner-name" name="learner-name" type="text" required placeholder="e.g. Jisoo, Ravi, Chris" />
+        <button type="submit" class="primary">Start 10-question set</button>
+        <p class="micro-copy">We’ll mix English, maths, science, history, and geography—two tracks from each subject catalogue every time.</p>
+      </form>
+    </section>
+
+    <section id="quiz-screen" class="panel">
+      <div class="quiz-meta">
+        <div class="badge" id="quiz-badge">Quiz ready</div>
+        <div class="meta-item"><span>Player</span><strong id="player-name"></strong></div>
+        <div class="meta-item"><span>Questions</span><strong>10 total / 2 per subject</strong></div>
+      </div>
+      <form id="quiz-form" class="card quiz-card">
+        <div id="question-stack"></div>
+        <div class="actions">
+          <button type="button" class="ghost" id="reset-btn">Back</button>
+          <button type="submit" class="primary" id="submit-btn">Lock in answers</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results-screen" class="panel">
+      <div class="card results-card">
+        <div class="score-wrap">
+          <p class="label">Final score</p>
+          <p class="score" id="score-value">0/10</p>
+          <p class="feedback" id="score-feedback">...</p>
+        </div>
+        <div class="result-meta">
+          <p><strong>Stage name:</strong> <span id="result-name"></span></p>
+          <p><strong>Set list:</strong> 2× English • 2× Maths • 2× Science • 2× History • 2× Geography</p>
+          <p class="status" id="email-status"></p>
+        </div>
+        <details class="answers">
+          <summary>Review every question</summary>
+          <div id="answer-review"></div>
+        </details>
+        <div class="actions">
+          <button type="button" class="ghost" id="another-btn">Run another soundcheck</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
